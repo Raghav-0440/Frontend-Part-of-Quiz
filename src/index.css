@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #1f4f6b;
+  background-color: #f4fcff;
+}
+
+body {
+  @apply bg-background font-sans text-primary antialiased;
+}
+
+button {
+  @apply focus:outline-none;
+}
+
+::selection {
+  background: #cce9fb;
+  color: #123749;
+}
+

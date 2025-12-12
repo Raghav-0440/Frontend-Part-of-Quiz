@@ -1,0 +1,23 @@
+<svg viewBox="0 0 344 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <g transform="scale(-1, 1) translate(-344, 0)">
+    <!-- Main rounded rectangle bubble box -->
+    <rect x="10" y="10" width="280" height="90" rx="20" ry="20" 
+          fill="white" stroke="#5eb3d6" stroke-width="2.5"/>
+    
+    <!-- Speech bubble tail/pointer pointing down-left -->
+    <path d="M 70 100 Q 50 110, 40 125" 
+          fill="none" stroke="#5eb3d6" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Triangle tail fill -->
+    <polygon points="70,100 50,115 60,105" fill="white" stroke="#5eb3d6" stroke-width="2"/>
+    
+    <!-- "Best of Luck!" text - counter-transformed to appear normal, centered -->
+    <text x="150" y="65" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" 
+          font-size="28" font-weight="600" fill="#0d3c52" text-anchor="middle"
+          transform="scale(-1, 1) translate(-300, 0)"
+          dominant-baseline="middle">
+      Best of Luck!
+    </text>
+  </g>
+</svg>
+
